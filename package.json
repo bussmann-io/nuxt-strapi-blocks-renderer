@@ -1,7 +1,7 @@
 {
     "name": "nuxt-strapi-blocks-renderer",
     "version": "1.1.8",
-    "packageManager": "pnpm@12.23.0",
+    "packageManager": "pnpm@12.29.0",
     "description": "Renderer for the strapi CMS blocks text content element.",
     "license": "MIT",
     "repository": {
@@ -43,21 +43,21 @@
         "test:watch": "vitest watch"
     },
     "dependencies": {
-        "@nuxt/kit": "^4.7.0",
+        "@nuxt/kit": "^4.7.1",
         "defu": "^6.1.7"
     },
     "devDependencies": {
-        "@nuxt/devtools": "^4.2.2",
+        "@nuxt/devtools": "^4.3.0",
         "@nuxt/eslint-config": "^1.17.0",
         "@nuxt/module-builder": "^1.0.4",
-        "@nuxt/schema": "^4.7.0",
-        "@nuxt/test-utils": "^4.4.0",
+        "@nuxt/schema": "^4.7.1",
+        "@nuxt/test-utils": "^4.5.0",
         "@nuxtjs/tailwindcss": "^6.14.0",
-        "eslint": "^10.15.0",
-        "nuxt": "^4.7.0",
+        "eslint": "^10.16.0",
+        "nuxt": "^4.7.1",
         "typescript": "^6.0.3",
         "vitest": "^5.1.2",
-        "vue-tsc": "^3.3.14"
+        "vue-tsc": "^3.4.1"
     },
     "keywords": [
         "nuxt",
